@@ -1,0 +1,45 @@
+/* Theme F: Color blocks
+   Flat saturated blocks on near-black, giant numerals, thin outlined pills,
+   no shadows. From the saving-goal, tile and 58% references.
+   Font: Instrument Sans (400, 500). */
+[data-theme="blocks"] {
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+
+  --color-canvas: #151515;
+  --color-surface: #E8ECFA;
+  --color-surface-alt: #A9B9F3;
+  --color-surface-sunk: #0B0B0B;
+  --color-ink: #FFFFFF;
+  --color-ink-muted: #A8A8A8;
+  --color-line: #FFFFFF;
+  --color-line-strong: #FFFFFF;
+
+  --color-accent: #2F5BEA;
+  --color-accent-ink: #FFFFFF;
+  --color-accent-2: #FF5A2B;
+  --color-accent-3: #FFE02E;
+  --color-primary: #FF5A2B;
+  --color-on-primary: #111111;
+  --color-focus: #FFE02E;
+
+  --radius-card: 20px;
+  --radius-row: 20px;
+  --radius-control: 8px;
+  --radius-pill: 999px;
+  --border-width: 1px;
+
+  /* Accordion */
+  --acc-gap: 10px;
+  --acc-row-bg: #E8ECFA;
+  --acc-row-ink: #2F5BEA;
+  --acc-open-bg: #2F5BEA;
+  --acc-open-ink: #FFFFFF;
+  --acc-answer-ink: #E8ECFA;
+  --acc-icon-bg: #2F5BEA;
+  --acc-icon-ink: #FFFFFF;
+  --acc-icon-open-bg: #FFFFFF;
+  --acc-icon-open-ink: #2F5BEA;
+  --acc-highlight-bg: transparent;
+  --acc-highlight-ink: #FFE02E;
+  --acc-highlight-radius: 0;
+}

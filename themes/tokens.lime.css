@@ -1,0 +1,44 @@
+/* Theme E: Mono and lime
+   Cool light gray canvas, white tiles, one black hero tile, lime as the signal
+   color and periwinkle as the second data color. Closest to Influency,
+   Goreno and Nilsson. Font: Hanken Grotesk (400, 500). */
+[data-theme="lime"] {
+  --font-sans: "Hanken Grotesk", system-ui, sans-serif;
+
+  --color-canvas: #E9EBEE;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F5F6F8;
+  --color-surface-sunk: #DDE0E5;
+  --color-ink: #0B0B0B;
+  --color-ink-muted: #6B7078;
+  --color-line: #D5D8DD;
+  --color-line-strong: #0B0B0B;
+
+  --color-accent: #D4F000;
+  --color-accent-ink: #0B0B0B;
+  --color-accent-2: #9DB4F8;
+  --color-primary: #0B0B0B;
+  --color-on-primary: #FFFFFF;
+  --color-focus: #0B0B0B;
+
+  --radius-card: 24px;
+  --radius-row: 24px;
+  --radius-control: 12px;
+  --radius-pill: 999px;
+  --border-width: 1px;
+
+  /* Accordion */
+  --acc-gap: 10px;
+  --acc-row-bg: #FFFFFF;
+  --acc-row-ink: #0B0B0B;
+  --acc-open-bg: #0B0B0B;
+  --acc-open-ink: #FFFFFF;
+  --acc-answer-ink: #BFC3CA;
+  --acc-icon-bg: #0B0B0B;
+  --acc-icon-ink: #FFFFFF;
+  --acc-icon-open-bg: #D4F000;
+  --acc-icon-open-ink: #0B0B0B;
+  --acc-highlight-bg: #D4F000;
+  --acc-highlight-ink: #0B0B0B;
+  --acc-highlight-radius: 10px;
+}

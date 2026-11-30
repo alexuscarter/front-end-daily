@@ -1,0 +1,75 @@
+/* Sage bento tokens (copied from themes/). Swap this file's contents to change theme. */
+/* Shared by every theme: spacing, type scale, motion.
+   Import this first, then ONE theme file. */
+:root {
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px;
+  --space-5: 24px; --space-6: 32px; --space-7: 48px; --space-8: 64px; --space-9: 96px;
+
+  --text-caption: 0.75rem;
+  --text-small: 0.875rem;
+  --text-body: 1rem;
+  --text-lead: 1.125rem;
+  --text-h3: clamp(1.125rem, 1rem + 0.5vw, 1.375rem);
+  --text-h2: clamp(1.75rem, 1.2rem + 2vw, 2.75rem);
+  --text-h1: clamp(2.25rem, 1.4rem + 3.5vw, 4rem);
+  --text-display: clamp(3.5rem, 2rem + 8vw, 8rem);
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --leading-tight: 1.05;
+  --leading-body: 1.55;
+  --tracking-tight: -0.02em;
+
+  --dur-fast: 120ms;
+  --dur-base: 240ms;
+  --dur-slow: 480ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.4, 0, 0.2, 1);
+
+  --container: 70rem;
+}
+
+/* Theme D: Sage bento
+   Calm and premium. Warm gray canvas, white and sage tiles, deep green ink,
+   hatched chart bars, pill chips, circle arrow buttons.
+   Font: Inter Tight (Google Fonts, weights 400 and 500). */
+:root,
+[data-theme="sage"] {
+  --font-sans: "Inter Tight", system-ui, sans-serif;
+
+  --color-canvas: #ECEBE6;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F7F6F2;
+  --color-surface-sunk: #E7E6E1;
+  --color-ink: #10281C;
+  --color-ink-muted: #5B6B60;
+  --color-line: #D9D8D2;
+  --color-line-strong: #7E9A6E;
+
+  --color-accent: #D6E6C4;
+  --color-accent-ink: #10281C;
+  --color-primary: #10281C;
+  --color-on-primary: #FFFFFF;
+  --color-focus: #10281C;
+
+  --radius-card: 28px;
+  --radius-row: 22px;
+  --radius-control: 14px;
+  --radius-pill: 999px;
+  --border-width: 1px;
+
+  /* Accordion */
+  --acc-gap: 10px;
+  --acc-row-bg: #F7F6F2;
+  --acc-row-ink: #10281C;
+  --acc-open-bg: #D6E6C4;
+  --acc-open-ink: #10281C;
+  --acc-answer-ink: #3F5A47;
+  --acc-icon-bg: #FFFFFF;
+  --acc-icon-ink: #10281C;
+  --acc-icon-open-bg: #FFFFFF;
+  --acc-icon-open-ink: #10281C;
+  --acc-highlight-bg: #D6E6C4;
+  --acc-highlight-ink: #10281C;
+  --acc-highlight-radius: 999px;
+}

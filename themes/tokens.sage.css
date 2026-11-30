@@ -1,0 +1,44 @@
+/* Theme D: Sage bento
+   Calm and premium. Warm gray canvas, white and sage tiles, deep green ink,
+   hatched chart bars, pill chips, circle arrow buttons.
+   Font: Inter Tight (Google Fonts, weights 400 and 500). */
+:root,
+[data-theme="sage"] {
+  --font-sans: "Inter Tight", system-ui, sans-serif;
+
+  --color-canvas: #ECEBE6;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F7F6F2;
+  --color-surface-sunk: #E7E6E1;
+  --color-ink: #10281C;
+  --color-ink-muted: #5B6B60;
+  --color-line: #D9D8D2;
+  --color-line-strong: #7E9A6E;
+
+  --color-accent: #D6E6C4;
+  --color-accent-ink: #10281C;
+  --color-primary: #10281C;
+  --color-on-primary: #FFFFFF;
+  --color-focus: #10281C;
+
+  --radius-card: 28px;
+  --radius-row: 22px;
+  --radius-control: 14px;
+  --radius-pill: 999px;
+  --border-width: 1px;
+
+  /* Accordion */
+  --acc-gap: 10px;
+  --acc-row-bg: #F7F6F2;
+  --acc-row-ink: #10281C;
+  --acc-open-bg: #D6E6C4;
+  --acc-open-ink: #10281C;
+  --acc-answer-ink: #3F5A47;
+  --acc-icon-bg: #FFFFFF;
+  --acc-icon-ink: #10281C;
+  --acc-icon-open-bg: #FFFFFF;
+  --acc-icon-open-ink: #10281C;
+  --acc-highlight-bg: #D6E6C4;
+  --acc-highlight-ink: #10281C;
+  --acc-highlight-radius: 999px;
+}

@@ -3,8 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Project name</title>
-    <meta name="description" content="One sentence about this project." />
+    <title>001 - FAQ Accordion</title>
+    <meta
+      name="description"
+      content="An FAQ accordion built with html, css and javascript."
+    />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -13,7 +16,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap"
     />
 
-    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="../template/tokens.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -21,7 +24,248 @@
 
     <main id="main">
       <div class="container">
-        <h1>Project name</h1>
+        <section class="questions-section">
+          <div class="questions-top">
+            <div class="questions-heading">
+              <span class="questions-eyebrow">Studio FAQ</span>
+
+              <h1>Questions, <span class="green-accent">answered</span></h1>
+            </div>
+            <p class="subtext">
+              Everything you need to know before we start a project together.
+            </p>
+          </div>
+          <div class="accordion">
+            <div class="question-row">
+              <h3 class="question-title">
+                <button
+                  class="question-button"
+                  type="button"
+                  aria-expanded="true"
+                  aria-controls="faq-1"
+                >
+                  <span class="question-text"
+                    >How long does a project take?</span
+                  >
+
+                  <span class="question-icon">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M11.3333 4.66666L4.66663 11.3333"
+                        stroke-width="1.33333"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke="currentColor"
+                      />
+                      <path
+                        d="M5.33337 4.66666H11.3334V10.6667"
+                        stroke-width="1.33333"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke="currentColor"
+                      />
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+
+              <div class="answer-grid" id="faq-1">
+                <div class="answer-wrapper">
+                  <p>
+                    Most sites ship within two weeks from kickoff. Larger builds
+                    with custom motion take four.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="question-row">
+              <h3 class="question-title">
+                <button
+                  class="question-button"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-2"
+                >
+                  <span class="question-text">Do you offer revisions?</span>
+                  <span class="question-icon">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M11.3333 4.66666L4.66663 11.3333"
+                        stroke-width="1.33333"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke="currentColor"
+                      />
+                      <path
+                        d="M5.33337 4.66666H11.3334V10.6667"
+                        stroke-width="1.33333"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke="currentColor"
+                      />
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div class="answer-grid" id="faq-2">
+                <div class="answer-wrapper">
+                  <p>
+                    Yes. Every project includes two rounds of revisions at the
+                    design stage and one round after the site is built.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="question-row">
+              <h3 class="question-title">
+                <button
+                  class="question-button"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-3"
+                >
+                  <span class="question-text">What do you need from me?</span>
+                  <span class="question-icon">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M11.3333 4.66666L4.66663 11.3333"
+                        stroke-width="1.33333"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke="currentColor"
+                      />
+                      <path
+                        d="M5.33337 4.66666H11.3334V10.6667"
+                        stroke-width="1.33333"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke="currentColor"
+                      />
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div class="answer-grid" id="faq-3">
+                <div class="answer-wrapper">
+                  <p>
+                    Your logo, any brand colors or fonts, and the copy for each
+                    page. If you don't have copy yet, we can write it for you.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="question-row">
+              <h3 class="question-title">
+                <button
+                  class="question-button"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-4"
+                >
+                  <span class="question-text">How much does a site cost?</span>
+                  <span class="question-icon">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M11.3333 4.66666L4.66663 11.3333"
+                        stroke-width="1.33333"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke="currentColor"
+                      />
+                      <path
+                        d="M5.33337 4.66666H11.3334V10.6667"
+                        stroke-width="1.33333"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke="currentColor"
+                      />
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div class="answer-grid" id="faq-4">
+                <div class="answer-wrapper">
+                  <p>
+                    Small sites start at $3,000. We'll send a fixed quote after
+                    a short call, so there are no surprise invoices.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="question-row">
+              <h3 class="question-title">
+                <button
+                  class="question-button"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="faq-5"
+                >
+                  <span class="question-text">Can you work with my brand?</span>
+                  <span class="question-icon">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M11.3333 4.66666L4.66663 11.3333"
+                        stroke-width="1.33333"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke="currentColor"
+                      />
+                      <path
+                        d="M5.33337 4.66666H11.3334V10.6667"
+                        stroke-width="1.33333"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke="currentColor"
+                      />
+                    </svg>
+                  </span>
+                </button>
+              </h3>
+              <div class="answer-grid" id="faq-5">
+                <div class="answer-wrapper">
+                  <p>
+                    Of course. We design inside your existing guidelines, or we
+                    can help you refresh them before we start.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="footer-wrap">
+            <p>Still have a question?</p>
+            <a href="#" class="cta-button">Book a call</a>
+          </div>
+        </section>
       </div>
     </main>
 

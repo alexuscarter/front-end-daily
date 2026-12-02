@@ -1,0 +1,51 @@
+/* Theme G: Neo (neobrutalist)
+   Flat bright blocks, thick ink outlines, hard offset shadows (no blur),
+   sticker shapes. Same palette as the Webflow "front-end-daily" site and the
+   Figma file "Front-end Daily · Webflow Neo".
+   Fonts: Space Grotesk (400, 500, 700) + Archivo Black (400) for display.
+   Use: link tokens.base.css, then this file, and set <html data-theme="neo">. */
+[data-theme="neo"] {
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-display: "Archivo Black", "Space Grotesk", system-ui, sans-serif;
+
+  /* Shared names (every theme sets these) */
+  --color-canvas: #F4F4F0;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F4F4F0;
+  --color-surface-sunk: #E6E6E0;
+  --color-ink: #000000;
+  --color-ink-muted: #4A4A4A;
+  --color-line: #000000;
+  --color-line-strong: #000000;
+
+  --color-accent: #FF90E8;
+  --color-accent-ink: #000000;
+  --color-primary: #000000;
+  --color-on-primary: #FFFFFF;
+  --color-focus: #000000;
+
+  /* Neo palette */
+  --neo-paper: #F4F4F0;
+  --neo-ink: #000000;
+  --neo-white: #FFFFFF;
+  --neo-pink: #FF90E8;
+  --neo-yellow: #FFC900;
+  --neo-orange: #FF7051;
+  --neo-purple: #9B7BFF;
+  --neo-green: #23A094;
+  --neo-sage: #66C17C; /* the kit reference's green background */
+
+  /* Neo shapes */
+  --radius-card: 4px;
+  --radius-row: 4px;
+  --radius-control: 4px;
+  --radius-pill: 999px;
+  --border-width: 2px;
+  --neo-border: var(--border-width) solid var(--neo-ink);
+
+  /* Hard shadows: offset only, no blur */
+  --neo-shadow-offset: 6px;
+  --neo-shadow: var(--neo-shadow-offset) var(--neo-shadow-offset) 0 var(--neo-ink);
+  --neo-shadow-sm: 3px 3px 0 var(--neo-ink);
+  --neo-shadow-none: 0 0 0 var(--neo-ink); /* animates smoothly from the others */
+}

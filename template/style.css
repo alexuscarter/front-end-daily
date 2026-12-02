@@ -1,7 +1,3 @@
-/* Base. Every value comes from tokens.css.
-   No global box-sizing reset: .container is content-box, so max-width
-   excludes the padding (70rem + 2 x 80px = 1280px). */
-
 * {
   margin: 0;
   padding: 0;

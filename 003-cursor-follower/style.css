@@ -1,0 +1,258 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-body);
+  color: var(--color-ink);
+  background: var(--color-canvas);
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+h1 {
+  font-size: var(--text-h1);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: -100%;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-radius: var(--radius-pill);
+}
+
+.skip-link:focus {
+  top: var(--space-4);
+}
+
+.container {
+  max-width: calc(var(--container) + var(--space-10) * 2);
+  margin-inline: auto;
+  padding-inline: var(--space-10);
+}
+
+.cursor {
+  height: var(--space-6);
+  width: var(--space-6);
+  background-color: var(--color-accent-2);
+  border-radius: var(--radius-pill);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  border: var(--border-width) solid var(--color-ink);
+  pointer-events: none;
+  translate: -50% -50%;
+  transition:
+    opacity var(--dur-base) var(--ease-out),
+    width var(--dur-base) var(--ease-out),
+    height var(--dur-base) var(--ease-out);
+}
+
+[data-state="hidden"] {
+  opacity: 0;
+}
+
+[data-state="card"] {
+  opacity: 0;
+}
+
+[data-state="link"] {
+  width: var(--space-8);
+  height: var(--space-8);
+}
+
+main {
+  padding-block: var(--space-9);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.site-header {
+  display: flex;
+  padding-block: var(--space-4);
+  justify-content: space-between;
+}
+
+.nav-list {
+  display: flex;
+  gap: var(--space-4);
+  list-style: none;
+}
+
+.eyebrow,
+.chip,
+.card-chip {
+  border: var(--border-width) solid var(--color-ink);
+  width: max-content;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+  letter-spacing: var(--tracking-tight);
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+h1 {
+  font-size: var(--text-display);
+  line-height: var(--leading-tight);
+}
+
+.card-heading {
+  font-size: var(--text-display);
+}
+
+h3 {
+  font-size: var(--text-h3);
+}
+
+.text-accent {
+  display: inline-block;
+  white-space: nowrap;
+  background-color: var(--color-accent);
+  padding: var(--space-1);
+  border-radius: var(--radius-row);
+}
+
+.cards-grid {
+  padding-top: var(--space-9);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.card-grid-item {
+  padding: var(--space-3);
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.card-bento {
+  aspect-ratio: 4/3;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: var(--radius-card);
+  padding: var(--space-3);
+  position: relative;
+  overflow: hidden;
+}
+
+.frame {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-bento-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card-bottom {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-label {
+  padding-top: var(--space-3);
+  display: flex;
+  justify-content: space-between;
+}
+
+.is-accent {
+  background-color: var(--color-accent);
+}
+.is-blue {
+  background-color: var(--color-accent-2);
+}
+.is-black {
+  color: var(--color-on-primary);
+  background-color: var(--color-ink);
+}
+.is-black .chip {
+  border-color: currentColor;
+}
+.is-grey {
+  background-color: var(--color-line);
+}
+
+.card-chip {
+  background-color: var(--color-accent);
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  opacity: 0;
+  color: var(--color-ink);
+  transition: opacity var(--dur-base) var(--ease-out);
+}
+
+.is-hovering .card-chip {
+  opacity: 1;
+}
+/* Media queries can't use var(), so the breakpoint is a literal. */
+@media (max-width: 768px) {
+  .container {
+    padding-inline: var(--space-5);
+  }
+
+  main {
+    padding-block: var(--space-7);
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .cursor,
+  .card-chip {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en" data-theme="lime">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>003 Cursor Follower</title>
+    <meta
+      name="description"
+      content="A custom cursor that trails the pointer, and a View project chip that follows it inside each card."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap"
+    />
+
+    <link rel="stylesheet" href="../themes/tokens.base.css" />
+    <link rel="stylesheet" href="../themes/tokens.lime.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="cursor" data-state="hidden" aria-hidden="true"></div>
+
+    <header class="site-header container">
+      <a href="#" class="wordmark">Northfield</a>
+      <nav aria-label="Main">
+        <ul class="nav-list">
+          <li>
+            <a href="#" class="nav-link">Work</a>
+          </li>
+          <li>
+            <a href="#" class="nav-link">About</a>
+          </li>
+          <li>
+            <a href="#" class="nav-link">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <div class="container">
+        <section class="hero">
+          <p class="eyebrow chip">Selected Work</p>
+          <h1>Work that <span class="text-accent">moves</span></h1>
+          <p>Hover a card. The cursor knows where it is.</p>
+        </section>
+        <div class="cards-grid">
+          <a href="#" class="card-grid-item">
+            <div class="card-bento is-accent">
+              <span class="card-chip" aria-hidden="true">View Project →</span>
+              <div class="frame">
+                <div class="card-bento-top">
+                  <p class="card-number">01</p>
+                  <span class="chip">Brand</span>
+                </div>
+                <span class="card-heading" aria-hidden="true">Fern</span>
+              </div>
+            </div>
+            <!-- label outside of the box -->
+            <div class="card-bottom">
+              <div class="card-label">
+                <h2>Fern &amp; Field</h2>
+                <p>2026</p>
+              </div>
+              <div class="card-description">
+                <p>Identity for a flower farm</p>
+              </div>
+            </div>
+          </a>
+          <!-- end of card item -->
+          <a href="#" class="card-grid-item">
+            <div class="card-bento is-black">
+              <span class="card-chip" aria-hidden="true">View Project →</span>
+              <div class="frame">
+                <div class="card-bento-top">
+                  <p class="card-number">02</p>
+                  <span class="chip">Web</span>
+                </div>
+                <span class="card-heading" aria-hidden="true">Night</span>
+              </div>
+            </div>
+            <!-- label outside of the box -->
+            <div class="card-bottom">
+              <div class="card-label">
+                <h2>Night Shift Radio</h2>
+                <p>2026</p>
+              </div>
+              <div class="card-description">
+                <p>Site for a late-night station</p>
+              </div>
+            </div>
+          </a>
+          <!-- end of card item -->
+          <a href="#" class="card-grid-item">
+            <div class="card-bento is-blue">
+              <span class="card-chip" aria-hidden="true">View Project →</span>
+              <div class="frame">
+                <div class="card-bento-top">
+                  <p class="card-number">03</p>
+                  <span class="chip">Print</span>
+                </div>
+                <span class="card-heading" aria-hidden="true">Halftone</span>
+              </div>
+            </div>
+            <!-- label outside of the box -->
+            <div class="card-bottom">
+              <div class="card-label">
+                <h2>Halftone Zine</h2>
+                <p>2025</p>
+              </div>
+              <div class="card-description">
+                <p>Print and type system</p>
+              </div>
+            </div>
+          </a>
+          <!-- end of card item -->
+          <a href="#" class="card-grid-item">
+            <div class="card-bento is-grey">
+              <span class="card-chip" aria-hidden="true">View Project →</span>
+              <div class="frame">
+                <div class="card-bento-top">
+                  <p class="card-number">04</p>
+                  <span class="chip">Motion</span>
+                </div>
+                <span class="card-heading" aria-hidden="true">Slow</span>
+              </div>
+            </div>
+            <!-- label outside of the box -->
+            <div class="card-bottom">
+              <div class="card-label">
+                <h2>Slow Loop</h2>
+                <p>2025</p>
+              </div>
+              <div class="card-description">
+                <p>Looping type for a festival</p>
+              </div>
+            </div>
+          </a>
+          <!-- end of card item -->
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="container">
+        <p>Have a project in mind?</p>
+        <a href="#" class="footer-link">Say hello →</a>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

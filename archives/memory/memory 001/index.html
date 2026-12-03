@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en" data-theme="neo">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>002 Tabs</title>
+    <meta
+      name="description"
+      content="Tabs component with html, css and javascript."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&display=swap"
+    />
+
+    <link rel="stylesheet" href="../../../themes/tokens.base.css" />
+    <link rel="stylesheet" href="../../../themes/tokens.neo.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <main id="main">
+      <div class="container">
+        <section class="services">
+          <div class="services-header">
+            <div class="services-title">
+              <span class="chip">Studio services</span>
+              <h1>What we do, <span class="text-accent">and how</span></h1>
+            </div>
+            <p class="subtext">
+              Everything you need to know before we start a project together.
+            </p>
+          </div>
+          <!-- end of services top -->
+
+          <div class="card" data-tabs>
+            <div class="card-head">
+              <h2 class="card-heading" id="services-heading">Services</h2>
+
+              <div
+                class="tablist"
+                role="tablist"
+                aria-labelledby="services-heading"
+              >
+                <button
+                  class="tab-button"
+                  type="button"
+                  role="tab"
+                  id="brand-tab"
+                  aria-controls="brand-panel"
+                  aria-selected="true"
+                  tabindex="0"
+                >
+                  Brand
+                </button>
+                <button
+                  class="tab-button"
+                  type="button"
+                  role="tab"
+                  id="web-tab"
+                  aria-controls="web-panel"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Web
+                </button>
+                <button
+                  class="tab-button"
+                  type="button"
+                  role="tab"
+                  id="motion-tab"
+                  aria-controls="motion-panel"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Motion
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="panel"
+              role="tabpanel"
+              id="brand-panel"
+              aria-labelledby="brand-tab"
+              tabindex="0"
+            >
+              <div class="panel-text">
+                <h3 class="panel-label">Brand identity</h3>
+                <p class="panel-text-body">
+                  A logo, a type system and colors that work everywhere, from
+                  your site to your stickers.
+                </p>
+                <ul class="chip-list">
+                  <li class="chip">Logo</li>
+                  <li class="chip">Type system</li>
+                  <li class="chip">Brand guide</li>
+                </ul>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-tile-text-large">3 wks</span>
+                <p class="stat-label">from kickoff to final files</p>
+              </div>
+            </div>
+
+            <div
+              class="panel"
+              role="tabpanel"
+              id="web-panel"
+              aria-labelledby="web-tab"
+              tabindex="0"
+              hidden
+            >
+              <div class="panel-text">
+                <h3 class="panel-label">Website design and build</h3>
+                <p class="panel-text-body">
+                  A fast, accessible site designed in Figma and hand-coded, with
+                  a CMS you can edit yourself.
+                </p>
+                <ul class="chip-list">
+                  <li class="chip">Design</li>
+                  <li class="chip">Build</li>
+                  <li class="chip">CMS</li>
+                </ul>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-tile-text-large">2 wks</span>
+                <p class="stat-label">from kickoff to launch</p>
+              </div>
+            </div>
+
+            <div
+              class="panel"
+              role="tabpanel"
+              id="motion-panel"
+              aria-labelledby="motion-tab"
+              tabindex="0"
+              hidden
+            >
+              <div class="panel-text">
+                <h3 class="panel-label">Motion and interaction</h3>
+                <p class="panel-text-body">
+                  Hover states, scroll effects and page transitions that make a
+                  site feel alive without slowing it down.
+                </p>
+                <ul class="chip-list">
+                  <li class="chip">Hover</li>
+                  <li class="chip">Scroll</li>
+                  <li class="chip">Transitions</li>
+                </ul>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-tile-text-large">1 wk</span>
+                <p class="stat-label">added to any site</p>
+              </div>
+            </div>
+          </div>
+          <!-- end of services card -->
+
+          <div class="card" data-tabs>
+            <div class="card-head">
+              <h2 class="card-heading" id="process-heading">Process</h2>
+
+              <div
+                class="tablist"
+                role="tablist"
+                aria-labelledby="process-heading"
+              >
+                <button
+                  class="tab-button"
+                  type="button"
+                  role="tab"
+                  id="discover-tab"
+                  aria-controls="discover-panel"
+                  aria-selected="true"
+                  tabindex="0"
+                >
+                  Discover
+                </button>
+                <button
+                  class="tab-button"
+                  type="button"
+                  role="tab"
+                  id="design-tab"
+                  aria-controls="design-panel"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Design
+                </button>
+                <button
+                  class="tab-button"
+                  type="button"
+                  role="tab"
+                  id="build-tab"
+                  aria-controls="build-panel"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Build
+                </button>
+                <button
+                  class="tab-button"
+                  type="button"
+                  role="tab"
+                  id="launch-tab"
+                  aria-controls="launch-panel"
+                  aria-selected="false"
+                  tabindex="-1"
+                >
+                  Launch
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="panel"
+              role="tabpanel"
+              id="discover-panel"
+              aria-labelledby="discover-tab"
+              tabindex="0"
+            >
+              <div class="panel-text">
+                <h3 class="panel-label">Discover</h3>
+                <p class="panel-text-body">
+                  A kickoff call, a written brief and a moodboard, so we agree
+                  on the goal before anything is drawn.
+                </p>
+                <ul class="chip-list">
+                  <li class="chip">Call</li>
+                  <li class="chip">Brief</li>
+                  <li class="chip">Moodboard</li>
+                </ul>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-tile-text-large">2 days</span>
+                <p class="stat-label">to an agreed brief</p>
+              </div>
+            </div>
+
+            <div
+              class="panel"
+              role="tabpanel"
+              id="design-panel"
+              aria-labelledby="design-tab"
+              tabindex="0"
+              hidden
+            >
+              <div class="panel-text">
+                <h3 class="panel-label">Design</h3>
+                <p class="panel-text-body">
+                  Two directions in Figma, then one refined design for desktop
+                  and phone after your feedback.
+                </p>
+                <ul class="chip-list">
+                  <li class="chip">Directions</li>
+                  <li class="chip">Feedback</li>
+                  <li class="chip">Final file</li>
+                </ul>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-tile-text-large">5 days</span>
+                <p class="stat-label">to an approved design</p>
+              </div>
+            </div>
+
+            <div
+              class="panel"
+              role="tabpanel"
+              id="build-panel"
+              aria-labelledby="build-tab"
+              tabindex="0"
+              hidden
+            >
+              <div class="panel-text">
+                <h3 class="panel-label">Build</h3>
+                <p class="panel-text-body">
+                  Hand-coded, tested with a keyboard and a screen reader, and
+                  checked on real phones.
+                </p>
+                <ul class="chip-list">
+                  <li class="chip">Code</li>
+                  <li class="chip">Testing</li>
+                  <li class="chip">Review</li>
+                </ul>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-tile-text-large">5 days</span>
+                <p class="stat-label">to a staging link</p>
+              </div>
+            </div>
+
+            <div
+              class="panel"
+              role="tabpanel"
+              id="launch-panel"
+              aria-labelledby="launch-tab"
+              tabindex="0"
+              hidden
+            >
+              <div class="panel-text">
+                <h3 class="panel-label">Launch</h3>
+                <p class="panel-text-body">
+                  We connect your domain, hand over the CMS and stay on call for
+                  the first two weeks.
+                </p>
+                <ul class="chip-list">
+                  <li class="chip">Domain</li>
+                  <li class="chip">Handover</li>
+                  <li class="chip">Support</li>
+                </ul>
+              </div>
+              <div class="stat-tile">
+                <span class="stat-tile-text-large">1 day</span>
+                <p class="stat-label">to live</p>
+              </div>
+            </div>
+          </div>
+          <!-- end of process card -->
+        </section>
+      </div>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

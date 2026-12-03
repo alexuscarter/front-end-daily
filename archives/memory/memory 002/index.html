@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-theme="neo">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project name</title>
+    <meta name="description" content="One sentence about this project." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../../../themes/tokens.base.css" />
+    <link rel="stylesheet" href="../../../themes/tokens.neo.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <main id="main">
+      <div class="container">
+        <h1>Start a Project</h1>
+
+        <section class="section_form">
+          <form action="submit" class="submit-form" novalidate>
+            <div class="form_item">
+              <label for="name">Name</label>
+              <input
+                required
+                type="text"
+                name="name"
+                id="name"
+                autocomplete="name"
+                aria-describedby="name-error"
+              />
+              <p id="name-error" class="field-error"></p>
+            </div>
+
+            <div class="form_item">
+              <label for="email">Email</label>
+              <input
+                required
+                type="email"
+                name="email"
+                id="email"
+                autocomplete="email"
+                aria-describedby="email-error"
+              />
+              <p id="email-error" class="field-error"></p>
+            </div>
+
+            <div class="form_item">
+              <fieldset id="toggle-error" aria-describedby="toggle-error">
+                <legend>What do you need?</legend>
+                <button
+                  class="toggle-button"
+                  type="button"
+                  aria-pressed="false"
+                >
+                  Web
+                </button>
+                <button
+                  class="toggle-button"
+                  type="button"
+                  aria-pressed="false"
+                >
+                  Brand
+                </button>
+                <button
+                  class="toggle-button"
+                  type="button"
+                  aria-pressed="false"
+                >
+                  Motion
+                </button>
+                <p class="field-error"></p>
+              </fieldset>
+            </div>
+
+            <div class="form_item">
+              <label for="message">Message</label>
+              <textarea
+                required
+                id="message"
+                name="message"
+                rows="4"
+                cols="50"
+                placeholder="..."
+                aria-describedby="message-error"
+              >
+              </textarea>
+              <p id="message-error" class="field-error"></p>
+            </div>
+            <!-- bottom of form  -->
+            <div class="form_item">
+              <label
+                ><input
+                  type="checkbox"
+                  name="terms"
+                  class="checkbox"
+                  aria-describedby="consent-error"
+                />
+                I agree to the terms</label
+              >
+              <p
+                id="consent-error"
+                class="field-error"
+                aria-describedby="consent-error"
+              ></p>
+            </div>
+
+            <button type="submit" class="submit-button">Start a Project</button>
+            <p role="status" class="form-status"></p>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

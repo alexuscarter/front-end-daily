@@ -1,0 +1,185 @@
+/* Base. Every value comes from tokens.css.
+   No global box-sizing reset: .container is content-box, so max-width
+   excludes the padding (70rem + 2 x 80px = 1280px). */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  font-weight: var(--weight-regular);
+  line-height: var(--leading-body);
+  color: var(--color-ink);
+  background: var(--neo-green);
+  -webkit-font-smoothing: antialiased;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+h1 {
+  font-size: var(--text-h1);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-tight);
+  letter-spacing: var(--tracking-tight);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: -100%;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  border-radius: var(--radius-pill);
+}
+
+.skip-link:focus {
+  top: var(--space-4);
+}
+
+.container {
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: var(--space-10);
+}
+
+main {
+  padding-block: var(--space-9);
+}
+
+.grid {
+  display: grid;
+  grid-template-rows: repeat(4, 1fr);
+  gap: var(--space-5);
+}
+
+.chip {
+  background-color: var(--neo-paper);
+  padding: var(--space-1) var(--space-2);
+  border: none;
+  border-radius: var(--radius-pill);
+  padding-bottom: var(--space-1);
+}
+
+.row {
+  display: flex;
+  gap: var(--space-4);
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.shadow {
+  box-shadow: var(--neo-shadow);
+}
+
+.subscribe-button {
+  border: var(--neo-border);
+  padding: var(--space-2) var(--space-6);
+  background-color: var(--neo-pink);
+}
+
+#email-input {
+  font-size: var(--text-caption);
+  border: none;
+  padding-left: var(--space-2);
+}
+#email-input::after {
+  content: "";
+  height: var(--border-width);
+  width: 80%;
+  background-color: var(--neo-ink);
+}
+
+.subscribe-form {
+  display: flex;
+  justify-content: space-between;
+  border: var(--neo-border);
+  background-color: var(--color-surface);
+  width: 42ch;
+}
+
+.button-wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  text-decoration: none;
+}
+
+.button {
+  padding: var(--space-2) var(--space-2);
+  border: var(--neo-border);
+  text-decoration: none;
+  text-align: center;
+  color: inherit;
+  transition: box-shadow var(--dur-fast) var(--ease-out);
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+}
+
+.button:hover {
+  border: var(--neo-border);
+  box-shadow: var(--neo-shadow);
+}
+
+.primary-button {
+  background-color: var(--neo-yellow);
+}
+
+.secondary-button {
+  display: flex;
+  background-color: var(--color-surface);
+  position: relative;
+}
+
+.button-text {
+  width: 60%;
+}
+
+.icon {
+  position: absolute;
+  width: 40%;
+  height: 100%;
+  top: 0;
+  right: 0;
+  background-color: var(--neo-pink);
+  border-left: var(--neo-border);
+}
+
+/* Media queries can't use var(), so the breakpoint is a literal. */
+@media (max-width: 768px) {
+  .container {
+    padding-inline: var(--space-5);
+  }
+
+  main {
+    padding-block: var(--space-7);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
